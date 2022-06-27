@@ -77,4 +77,6 @@ Para poder llevar a cabo estos algoritmos, y saber la solución o el conjunto de
 - Poda: Estrategia 1
   - Eliminar las peores soluciones (individuos con peor fitness) que sobrepasan el limite de población, comparando con los demás individuos.
 
+- Clonación
+  - En caso de una población impar, se clonaría el ultimo individuo a sí mismo.
 </details>
