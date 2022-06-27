@@ -52,6 +52,9 @@ Para poder llevar a cabo estos algoritmos, y saber la solución o el conjunto de
     - t: tiempo recorrido (incrementos de 0.0.1)
     - g: gravedad
 
+- Selección (Competencia): aleatorizar parejas
+  - Dado el conjunto de individuos, estos se desordenaran.
+  - Una vez desordenados, se escogerán parejas secuencialmente, con ello aseguramos que la "genética" o "descendencia" sea más diversa y genere mejores individuos.
 
 - Cruza
   - Tomando parejas de individuos, se deberán tomar los valores de los `genes a cruzar`.
